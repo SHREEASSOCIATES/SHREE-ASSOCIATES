@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SHREE ASSOCIATES Rajkot - Loans, Accounting, GST, Income Tax, Legal, Financial and Revenue services.">
+  <title>SHREE ASSOCIATES | Legal, Financial & Tax Advisor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="#home"><img src="logo.jpeg" alt="SHREE ASSOCIATES logo"></a>
+    <button class="menu" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#loans">Loans</a>
+      <a href="#about">About Us</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="tel:+916353824449">Call Now</a>
+      <a class="btn btn-primary" href="https://wa.me/916353824449?text=Hello%20SHREE%20ASSOCIATES%2C%20I%20would%20like%20information%20about%20your%20services." target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">LEGAL • FINANCIAL • TAX ADVISOR</span>
+      <h1>Your Trusted Partner for <span>Financial, Tax & Business Services</span></h1>
+      <p>Loans, Accounting, GST, Income Tax, Legal & Documentation and Revenue Services — professional assistance under one roof.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary btn-lg" href="#contact">Get Started</a>
+        <a class="btn btn-light btn-lg" href="#loans">Apply for Loan</a>
+      </div>
+      <div class="trust">
+        <span>✓ Professional Assistance</span><span>✓ Transparent Process</span>
+        <span>✓ Multiple Services</span><span>✓ Customer Support</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-logo"><img src="logo.jpeg" alt="SHREE ASSOCIATES"></div>
+      <h3>One Place. Multiple Solutions.</h3>
+      <p>Serving individuals, professionals, traders and businesses.</p>
+      <div class="mini-grid">
+        <div>💰<b>Loans</b></div><div>📊<b>Accounting</b></div>
+        <div>🧾<b>GST</b></div><div>💼<b>Income Tax</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">OUR SERVICES</span><h2>Everything You Need, Under One Roof</h2><p>Professional assistance for your financial, tax, accounting and documentation needs.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">💰</div><h3>Loan Services</h3><p>Home Loan, Business Loan, Personal Loan, LAP, Mortgage, Balance Transfer and more.</p><a href="#loans">Explore Loans →</a></article>
+      <article class="card"><div class="icon">📊</div><h3>Accounting</h3><p>Bookkeeping, Tally, GST Accounting, P&L, Balance Sheet and financial statements.</p><a href="#contact">Get Assistance →</a></article>
+      <article class="card"><div class="icon">🧾</div><h3>GST Services</h3><p>Registration, Returns, Amendment, Cancellation, Revocation, Notice and DRC-03 assistance.</p><a href="#contact">Get GST Assistance →</a></article>
+      <article class="card"><div class="icon">💼</div><h3>Income Tax</h3><p>Individual & Business ITR, TDS Returns, Tax Planning and Notice Assistance.</p><a href="#contact">Get Tax Assistance →</a></article>
+      <article class="card"><div class="icon">⚖️</div><h3>Legal & Documentation</h3><p>Documentation, affidavits, agreements, applications and property documentation assistance.</p><a href="#contact">Explore Services →</a></article>
+      <article class="card"><div class="icon">🏛️</div><h3>Revenue & Government</h3><p>Revenue-related applications, certificates and government online service assistance.</p><a href="#contact">Explore Services →</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="loans" class="section alt">
+  <div class="container two-col">
+    <div>
+      <span class="eyebrow">LOAN SERVICES</span><h2>Find the Right Loan for Your Need</h2>
+      <p>Get assistance for home, business, personal and property-related financing requirements.</p>
+      <div class="loan-list"><span>Home Loan</span><span>Business Loan</span><span>Personal Loan</span><span>Loan Against Property</span><span>Mortgage Loan</span><span>Balance Transfer</span><span>Vehicle Loan</span></div>
+      <a class="btn btn-primary" href="#contact">Apply Now</a>
+    </div>
+    <div class="calculator">
+      <h3>EMI Calculator</h3>
+      <label>Loan Amount (₹)<input id="amount" type="number" value="1000000"></label>
+      <label>Interest Rate (% p.a.)<input id="rate" type="number" step="0.01" value="9"></label>
+      <label>Tenure (Years)<input id="years" type="number" value="20"></label>
+      <button class="btn btn-primary full" onclick="calculateEMI()">Calculate EMI</button>
+      <div class="results"><div><small>Monthly EMI</small><strong id="emi">₹8,997</strong></div><div><small>Total Interest</small><strong id="interest">₹11,59,280</strong></div><div><small>Total Payable</small><strong id="total">₹21,59,280</strong></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">WHY CHOOSE US</span><h2>Professional Support You Can Trust</h2></div>
+    <div class="features"><div><b>All-in-One Services</b><p>Multiple services under one roof.</p></div><div><b>Transparent Process</b><p>Clear communication and straightforward assistance.</p></div><div><b>Customer Support</b><p>Easy communication by phone and WhatsApp.</p></div><div><b>Rajkot Presence</b><p>Convenient local office in Rajkot, Gujarat.</p></div></div>
+  </div>
+</section>
+
+<section class="steps section alt">
+  <div class="container"><div class="section-head"><span class="eyebrow">HOW IT WORKS</span><h2>Simple 4-Step Process</h2></div>
+  <div class="step-grid"><div><span>01</span><h3>Submit Requirement</h3><p>Tell us what you need.</p></div><div><span>02</span><h3>Discuss</h3><p>Discuss your requirement with our team.</p></div><div><span>03</span><h3>Submit Documents</h3><p>Provide the required documents.</p></div><div><span>04</span><h3>Get Assistance</h3><p>Receive professional assistance.</p></div></div></div>
+</section>
+
+<section id="about" class="section">
+  <div class="container about"><div><span class="eyebrow">ABOUT SHREE ASSOCIATES</span><h2>Making Complex Processes Simpler</h2></div><div><p>SHREE ASSOCIATES is a professional consultancy providing assistance in financial, taxation, accounting, loan, legal documentation and revenue-related services. Our goal is to simplify complex financial and documentation processes and provide convenient professional assistance to individuals and businesses.</p></div></div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <div class="container contact-grid">
+    <div><span class="eyebrow">CONTACT US</span><h2>Let's Discuss Your Requirement</h2>
+      <div class="contact-info"><p>📍 <b>Office:</b><br>G-4, Apple Ambiance, Near Dhodakiya School, Balaji Hall, Rajkot - 360004, Gujarat</p>
+      <p>📞 <b>Phone:</b> <a href="tel:+916353824449">6353824449</a> · <a href="tel:+919016060175">9016060175</a> · <a href="tel:+919974551434">9974551434</a></p>
+      <p>✉️ <b>Email:</b> <a href="mailto:kashyapvaishmnav13@gmail.com">kashyapvaishmnav13@gmail.com</a></p></div>
+      <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Apple%20Ambiance%20Near%20Dhodakiya%20School%20Balaji%20Hall%20Rajkot%20360004" target="_blank">Get Directions</a>
+    </div>
+    <form class="form" onsubmit="submitForm(event)">
+      <input required placeholder="Full Name"><input required type="tel" placeholder="Mobile Number"><input type="email" placeholder="Email">
+      <select required><option value="">Service Required</option><option>Loan</option><option>Accounting</option><option>GST</option><option>Income Tax</option><option>Legal Services</option><option>Revenue Services</option><option>Other</option></select>
+      <textarea rows="5" placeholder="Message"></textarea><button class="btn btn-primary full">Send Enquiry</button>
+      <p id="formMsg" class="form-msg"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<a class="floating-wa" href="https://wa.me/916353824449?text=Hello%20SHREE%20ASSOCIATES%2C%20I%20would%20like%20information%20about%20your%20services." target="_blank" aria-label="WhatsApp">☘</a>
+<footer><div class="container footer-grid"><div><img src="logo.jpeg" alt="SHREE ASSOCIATES" class="footer-logo"><p>LEGAL, FINANCIAL & TAX ADVISOR</p></div><div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#loans">Loans</a><a href="#about">About Us</a><a href="#contact">Contact</a></div><div><h4>Services</h4><span>Loan</span><span>Accounting</span><span>GST</span><span>Income Tax</span><span>Legal & Revenue</span></div><div><h4>Contact</h4><span>6353824449</span><span>9016060175</span><span>9974551434</span><span>Rajkot, Gujarat</span></div></div><div class="copyright">© 2026 SHREE ASSOCIATES. All Rights Reserved. · <a href="#">Privacy Policy</a> · <a href="#">Terms & Conditions</a> · <a href="#">Disclaimer</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
